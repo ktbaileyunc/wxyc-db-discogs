@@ -3,6 +3,8 @@ import time
 import pandas as pd
 import re
 from pathlib import Path
+import os
+from dotenv import load_dotenv
 
 start_index: int
 end_index: int
@@ -10,8 +12,8 @@ last_index: int = 0
 
 def main() -> None:
     # Set up Discogs API client
-    YOUR_EMAIL = "ktbailey@unc.edu"
-    DISCOGS_API_TOKEN = "WYGUVmaQhjlcAOqIVTTzImqgtfLxJRNgQSwqooLK"
+    YOUR_EMAIL = ""
+    DISCOGS_API_TOKEN = ""
     d = discogs_client.Client(f'WXYC Station Report Testing/0.1 +{YOUR_EMAIL}',user_token=DISCOGS_API_TOKEN)
     
     global last_index
